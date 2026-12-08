@@ -1,6 +1,6 @@
 # Age of the Ring 日本語化Mod（非公式）
 
-[Age of the Ring](https://www.moddb.com/mods/the-horse-lords-a-total-modification-for-bfme)（AotR）のゲーム内テキストを日本語にするサブMODです。
+PC 版「[Age of the Ring](https://www.moddb.com/mods/the-horse-lords-a-total-modification-for-bfme)」（AotR 10.0.2 用）のゲーム内テキストを日本語にするサブMODです。
 
 - 対応: AotR 10.0.2
 - 作者: モルゴス
