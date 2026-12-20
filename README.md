@@ -1,9 +1,9 @@
 # Age of the Ring 日本語化Mod（非公式）
 
-PC 版「[Age of the Ring](https://www.moddb.com/mods/the-horse-lords-a-total-modification-for-bfme)」（10.1.0 用）を日本語で遊べるようにする非公式の日本語化Modです。
+PC 版「[Age of the Ring](https://www.moddb.com/mods/the-horse-lords-a-total-modification-for-bfme)」（10.1.1 用）を日本語で遊べるようにする非公式の日本語化Modです。
 ゲーム内の文章、ランチャーの画面、ムービーの字幕の 3 つに分かれています。必要なものだけ使うこともできます。音声は英語のままです。
 
-- 対応: PC 版「Age of the Ring」（10.1.0 用。ランチャー 2.2.1 で作成）
+- 対応: PC 版「Age of the Ring」（10.1.1 用。ランチャー 2.2.1 で作成）
 - 作者: モルゴス
 
 ## ダウンロード
@@ -12,9 +12,9 @@ PC 版「[Age of the Ring](https://www.moddb.com/mods/the-horse-lords-a-total-mo
 
 | ファイル | 内容 | 入れ方 |
 |---|---|---|
-| `AotR_Japanese_2.0.1.zip` | ゲーム内の文章（メニュー、ユニット・建物・技の名前、説明、キャンペーンの目標と台詞など） | **展開せずに**、ランチャーから入れる |
-| `AotR_Launcher_JP_2.0.0.zip` | ランチャー（AotR_Launcher.exe）の画面 | 展開して、ランチャーの隣に置く |
-| `AotR_Movie_Subtitles_JP_2.0.0.zip` | ムービーの字幕（台詞のある 43 本） | 展開して、bat を実行する |
+| `AotR_Japanese_2.0.2.zip` | ゲーム内の文章（メニュー、ユニット・建物・技の名前、説明、キャンペーンの目標と台詞など） | **展開せずに**、ランチャーから入れる |
+| `AotR_Launcher_JP_2.0.2.zip` | ランチャー（AotR_Launcher.exe）の画面 | 展開して、ランチャーの隣に置く |
+| `AotR_Movie_Subtitles_JP_2.0.2.zip` | ムービーの字幕（台詞のある 43 本） | 展開して、bat を実行する |
 
 `aotr_subs-source.zip` は、字幕を焼き込むプログラムのソースコードです。遊ぶだけなら要りません。
 
@@ -22,12 +22,12 @@ PC 版「[Age of the Ring](https://www.moddb.com/mods/the-horse-lords-a-total-mo
 
 ### 1. ランチャーの日本語化
 1. ランチャーを終わらせる
-2. `AotR_Launcher_JP_2.0.0.zip` を展開し、`winmm.dll` と `AotR_Launcher_JP` フォルダーを、`AotR_Launcher.exe` と同じフォルダーに置く
+2. `AotR_Launcher_JP_2.0.2.zip` を展開し、`winmm.dll` と `AotR_Launcher_JP` フォルダーを、`AotR_Launcher.exe` と同じフォルダーに置く
 
 AotR_Launcher.exe は書き換えません。ランチャーが更新されても、訳してある文は日本語のまま、増えた文や変わった文は英語で出る作りです。
 
 ### 2. ムービーの字幕
-1. `AotR_Movie_Subtitles_JP_2.0.0.zip` を、好きな場所へ全部展開する
+1. `AotR_Movie_Subtitles_JP_2.0.2.zip` を、好きな場所へ全部展開する
 2. ゲームとランチャーを終わらせる
 3. `字幕を付ける.bat` を実行し、メニューで「1」を選ぶ
 
@@ -36,7 +36,7 @@ AotR_Launcher.exe は書き換えません。ランチャーが更新されて�
 
 ### 3. ゲーム内の文章
 1. ランチャーの「MOD」タブ（英語のランチャーでは「MODS」）を開く
-2. 「ZIPからインストール」（英語のランチャーでは「Install from Zip」）を押して、`AotR_Japanese_2.0.1.zip` を選ぶ（展開しない）
+2. 「ZIPからインストール」（英語のランチャーでは「Install from Zip」）を押して、`AotR_Japanese_2.0.2.zip` を選ぶ（展開しない）
 3. 一覧の「日本語化 (Japanese Translation)」にチェックを入れて有効にする（入れただけでは有効になりません）
 4. ランチャーからゲームを起動する
 
@@ -51,7 +51,7 @@ AotR_Launcher.exe は書き換えません。ランチャーが更新されて�
 ## 必要なもの
 
 - Windows 10 / 11（64 ビット）
-- Age of the Ring 10.1.0 と、公式ランチャー
+- Age of the Ring 10.1.1 と、公式ランチャー
 - フォント「BIZ UDPゴシック」（Windows 10 / 11 に標準で入っています）
 
 ムービーの金色の字幕は、お使いの PC に「游明朝 Demibold」があればそれで、無ければ BIZ UDP明朝で描きます。
